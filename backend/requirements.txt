@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+joblib
+torch
+transformers
+fastapi
+uvicorn
+python-dotenv
+requests
